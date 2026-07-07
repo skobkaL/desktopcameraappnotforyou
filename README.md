@@ -34,3 +34,5 @@ pip install -r requirements.txt
 ```
 python main.py
 ```
+### Можно скачать приложение: 
+[тут](https://github.com/skobkaL/desktopcameraappnotforyou/releases/tag/v1.0.0 "https://github.com/skobkaL/desktopcameraappnotforyou/releases/tag/v1.0.0")
